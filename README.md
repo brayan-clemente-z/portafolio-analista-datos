@@ -1,8 +1,8 @@
-# Portafolio de Análisis de Datos 📊
+# Portafolio de Análisis de Datos 
 
 ¡Hola! Soy **Clemente Zuñiga Brayan I.**, aspirante a **Analista de Datos Junior** enfocado en transformar datos en decisiones claras de negocio.
 
-## 🛠️ Herramientas que manejo
+##  Herramientas que manejo
 * **Hojas de cálculo:** Google Sheets / Excel (Fórmulas lógicas, búsqueda, agregaciones condicionales y tablas dinámicas)
 * **Bases de datos:** SQL (En proceso de práctica)
 * **Visualización:** Dashboards y reportes ejecutivos
