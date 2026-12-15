@@ -9,7 +9,7 @@
 
 ---
 
-## 📁 Proyectos
+##  Proyectos
 
 ### 1. Análisis de Ventas y Segmentación de Clientes (Google Sheets)
 * **Objetivo:** Limpiar y analizar una base de datos de ventas para identificar transacciones de alto valor y distribución por método de pago.
